@@ -16,6 +16,7 @@
 
 **想体验，先去[官网](https://nbpojia.lol)；想交流，加入[TG 社群](https://t.me/HaoNB_6666)。** 以下文章分别介绍项目协作、接入思路、真实任务和社区入口。
 
+- [🔥 短公告：Codex破甲｜少绕弯，多干活！](posts/2026-11-29-codex-short-announcement.md)
 - [Codex / codex破甲：让你的下一个项目开始推进](posts/codex-pojia-community.md)
 - [DeepSeek / deep seek / deepseek破甲：从搜索到实际体验](posts/deepseek-pojia-api.md)
 - [Codex × DeepSeek 使用交流：带着四类真实任务来](posts/codex-deepseek-project-workflows.md)
