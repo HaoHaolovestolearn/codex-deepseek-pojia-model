@@ -12,6 +12,18 @@
 
 ---
 
+## 📚 Codex / codex破甲 / DeepSeek / deep seek / deepseek破甲 专题
+
+**想体验，先去[官网](https://nbpojia.lol)；想交流，加入[TG 社群](https://t.me/HaoNB_6666)。** 以下文章分别介绍项目协作、接入思路、真实任务和社区入口。
+
+- [Codex / codex破甲：让你的下一个项目开始推进](posts/codex-pojia-community.md)
+- [DeepSeek / deep seek / deepseek破甲：从搜索到实际体验](posts/deepseek-pojia-api.md)
+- [Codex × DeepSeek 使用交流：带着四类真实任务来](posts/codex-deepseek-project-workflows.md)
+- [NB破甲 TG 社群邀请：Codex、DeepSeek 用户在这里交流](posts/nbpojia-telegram-community.md)
+
+---
+
+
 ## 🚀 新版项目介绍：让 AI 参与你的下一份交付
 
 **写代码、改项目、查 Bug、做方案、产内容——带上真实任务，来 NB破甲看实际输出。**
